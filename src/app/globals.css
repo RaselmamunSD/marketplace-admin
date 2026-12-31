@@ -2,13 +2,27 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme {
+  --color-emerald-50: #e8faf2;
+  --color-emerald-100: #ccf4e3;
+  --color-emerald-200: #99e9c8;
+  --color-emerald-300: #66deac;
+  --color-emerald-400: #33cf8f;
+  --color-emerald-500: #15b876;
+  --color-emerald-600: #15b876;
+  --color-emerald-700: #119d64;
+  --color-emerald-800: #0d7a4e;
+  --color-emerald-900: #095838;
+  --color-emerald-950: #053522;
+}
+
 :root {
-  --bg: #f8fafc;
+  --bg: #ffffff;
   --surface: #ffffff;
   --border: #e2e8f0;
   --text: #0f172a;
   --muted: #475569;
-  --primary: #059669;
+  --primary: #15b876;
 }
 
 .dark {
@@ -17,7 +31,7 @@
   --border: #1f2937;
   --text: #f8fafc;
   --muted: #94a3b8;
-  --primary: #10b981;
+  --primary: #15b876;
 }
 
 body {
