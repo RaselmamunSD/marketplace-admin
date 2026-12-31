@@ -13,6 +13,7 @@ import {
   ScrollText,
   Settings,
   ShieldCheck,
+  Sparkles,
   Sun,
   Users,
 } from "lucide-react";
@@ -53,6 +54,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
     { href: "/reports", label: "Reports", icon: Flag, show: true },
     { href: "/users", label: "Users & Roles", icon: Users, show: canManageUsers(roles) },
     { href: "/categories", label: "Categories", icon: FolderTree, show: canManageCategories(roles) },
+    { href: "/vector-search", label: "AI Vector Search", icon: Sparkles, show: canReadAuditLogs(roles) },
     { href: "/settings", label: "Settings", icon: Settings, show: canReadAuditLogs(roles) },
     { href: "/audit-logs", label: "Audit Logs", icon: ScrollText, show: canReadAuditLogs(roles) },
   ].filter((item) => item.show);
